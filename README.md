@@ -34,4 +34,4 @@ Available for focused freelance engineering engagements — firmware refactoring
 
 - **Upwork**: [Evan Y. on Upwork](https://www.upwork.com/freelancers/~014cf8c6523558d6de)
 - **Email**: [evan.xuyi1@gmail.com](mailto:evan.xuyi1@gmail.com)
-- **Website**: `https://zijueyi1.github.io` *(coming soon)*
+- **Website**: [zijueyi1.github.io](https://zijueyi1.github.io)
